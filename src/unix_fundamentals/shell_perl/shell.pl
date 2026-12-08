@@ -5,6 +5,7 @@ use warnings;
 
 sub show_prompt() {
 	print "> ";
+	return;
 }
 
 show_prompt();
