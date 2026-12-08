@@ -13,4 +13,4 @@ while($line=<$fh>) {
 		print($line);
 	}
 }
-close(FILE) || die("unable to close file [$file]");
+close($fh) || die("unable to close file [$file]");
