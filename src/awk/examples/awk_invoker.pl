@@ -1,6 +1,7 @@
 #!/usr/bin/perl -w
 
 use strict;
+use warnings;
 use diagnostics;
 
 my(@arr)=split(",",$ARGV[0]);

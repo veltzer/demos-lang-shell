@@ -1,6 +1,7 @@
 #!/usr/bin/perl
 
 use strict;
+use warnings;
 use diagnostics;
 
 for(my($i)=0;$i<100000000;$i++) {

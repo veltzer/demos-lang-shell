@@ -1,6 +1,7 @@
 #!/usr/bin/perl
 
 use strict;
+use warnings;
 
 my($expression)=$ARGV[0];
 my($file)=$ARGV[1];
