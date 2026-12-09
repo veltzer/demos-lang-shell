@@ -10,7 +10,7 @@ my($file)=$ARGV[1];
 open(my $fh,"<",$file) || croak("unable to open file [$file]");
 my($line);
 while($line=<$fh>) {
-	if($line=~/$expression/) {
+	if($line=~/(?-x:$expression)/x) {
 		print($line);
 	}
 }
