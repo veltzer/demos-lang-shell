@@ -2,15 +2,16 @@
 
 use strict;
 use warnings;
+use Carp qw(croak);
 
 my($expression)=$ARGV[0];
 my($file)=$ARGV[1];
 
-open(my $fh,"<",$file) || die("unable to open file [$file]");
+open(my $fh,"<",$file) || croak("unable to open file [$file]");
 my($line);
 while($line=<$fh>) {
 	if($line=~/$expression/) {
 		print($line);
 	}
 }
-close($fh) || die("unable to close file [$file]");
+close($fh) || croak("unable to close file [$file]");
